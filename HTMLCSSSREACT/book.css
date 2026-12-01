@@ -1,0 +1,17 @@
+body{
+    background-color: aqua;
+    text-align: center;
+
+}
+
+h1{
+    color: blue
+}
+
+button{
+    background-color: rgb(78, 186, 78);
+    color: bisque;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
